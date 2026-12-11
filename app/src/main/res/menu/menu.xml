@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_sms" android:icon="@drawable/ic_sms"
+        android:title="Wyślij SMS z koordynatami" />
+    <item android:id="@+id/action_save" android:icon="@drawable/ic_save"
+        android:title="Zapisz zdjęcie mapy" />
+    <item android:id="@+id/action_share" android:icon="@drawable/ic_share"
+        android:title="Udostępnij wyniki" />
+    <item android:id="@+id/action_weather" android:icon="@drawable/ic_weather"
+        android:title="weather" />
+</menu>
